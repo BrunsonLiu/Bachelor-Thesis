@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.whl
+dist/
+build/
+
+# Virtual Environment
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# AI 工具记录
+.workbuddy/
+.qoder/
+.trae/
+
+# Large binaries
+*.zip
+*.doc
+*.docx
+*.pdf
+*.pptx
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.log
+*.out
+*.run.xml
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.nav
+*.snm
+*.vrb
+
+# Experiment results (large data, not versioned)
+thesis_code/results/
+
+# Gurobi license
+gurobi.lic
+
+# =====================================================================
+# 🔒 核心算法实现 — 论文发表前暂不公开
+# =====================================================================
+thesis_code/algorithm/
+thesis_code/config.py
+
+# =====================================================================
+# 🔒 论文过程材料（开题报告、答辩PPT、论文初稿等）
+# =====================================================================
+*开题报告*
+*初稿*
+*毕业论文*
+*毕业设计*
+
+# =====================================================================
+# 🔒 真实数据与论文参考文献（含研究笔记）
+# =====================================================================
+真实光伏数据分析/
+毕业论文参考文献/
+论文撰写规范.md
+thesis/
+
+# Thesis code build artifacts
+thesis_code/thesis_code.egg-info/
+thesis_code/gurobi.log
+thesis_code/logs/
+thesis_code/thesis_figures/

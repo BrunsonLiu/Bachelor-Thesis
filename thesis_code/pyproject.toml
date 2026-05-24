@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thesis-code"
+version = "1.0.0"
+description = "分布式光伏电站多无人机协同巡检优化研究 — 实验代码"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+    "gurobipy>=11.0",
+    "typing_extensions>=4.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[project.scripts]
+run-experiment = "scripts.run_experiment:main"
+run-taguchi = "scripts.run_taguchi:main"
+run-wilcoxon = "scripts.run_wilcoxon:main"
+run-ilp = "scripts.run_ilp_n20:main"
+run-moead-comparison = "scripts.run_moead_comparison:main"
+regenerate-figures = "scripts.regenerate_all:main"
+verify-paths = "scripts.verify_paths:main"
+
+[project.urls]
+Repository = "https://github.com/BrunsonLiu/thesis"

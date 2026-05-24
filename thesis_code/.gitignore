@@ -1,0 +1,5 @@
+# Experiment results
+results/
+
+# Gurobi license
+gurobi.lic
